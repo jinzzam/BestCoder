@@ -6,6 +6,7 @@
 <meta charset="UTF-8">
 <title>Insert title here</title>
 <link rel="stylesheet" href="../css/typing-style.css">
+<script type="text/javascript" src="typing.js"></script>
 </head>
 <body>
 	<div class="container">
